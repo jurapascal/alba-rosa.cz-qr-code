@@ -3,13 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
     <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome 4.7 (fonticons.com, SIL OFL 1.1): only the two icons the page uses (gear, download),
+         inlined so the whole icon font no longer blocks rendering -->
+    <style>
+      @font-face {
+        font-family: "FontAwesome";
+        src: url("data:font/woff2;base64,d09GMgABAAAAAAJ4AAwAAAAABEQAAAIpAAQBywAAAAAAAAAAAAAAAAAAAAAAAAAAGhYGYAA8EQgKhASDNQE2AiQDDAsIAAQgBQYHIBsaAwCOwradszgnCePLCinFw3/32n0zk1qOBxtb6RT7tJ10NbwCAV8N2D/Iy6YGnsxuBSQFiDNenbqpPwLJsqkaQReVzwnWFg4kgc4nRm3QziPpcxaM1hiVrauVFejTjBCSreemH0ExNCg/xErAm/SbbgDxBXDwfA+PAP0X04ujCTWaAk7QF34cJQM/lwVZLGHTDumWtK5B79L9oPtsSlS9BHo0M/yFTwgW6I2ktH3IyVnZX7HLr/Pq4jsC0Gpmm2HpFaQCZe4/7+ay4qaVz/mrKSlze1lxm5o25cebLw0rCTC2uqvNqCCuspaAAKtjwzfJreLG4NBVL48FmVO7Eqqj2sk9HG1o4Kvw7IVBBVTM1efLER6kouYVW8ydRxfy3vpzB0L0uBufexpE2FmPBjnJs8bT5J1sB8Q9u3MlvXvlhkysgqUwbwESlfQJWc8rKtLLgY/U/0emuUSUBczwdZw57UUFrNTXOQGTP0ZZKzueR1p9aq4puvR8/2o62t6kMC8/Gur4d2b27C3HD86VfzQX/KplhuuhINbQoo6aMr+suJCVZifHn5cK/LPpaGbQaEUf2kaV/HxwZcBCpzISNRGRTbODT188RtwRQKVZP8nMqqqvyso6lroxPfm3pSVGVcbFyLc2qST8cSKcQB9YBkkgUGIv9fMXmQud9n9yKjKAp9KBIuDfnG4ZoK6aKCmgLYHgSakVGAgasjmjcG5CnST47IS4NQThTRkAAAA=") format("woff2");
+        font-weight: normal;
+        font-style: normal;
+        font-display: block;
+      }
+
+      .fa {
+        display: inline-block;
+        font: normal normal normal 14px/1 FontAwesome;
+        font-size: inherit;
+        text-rendering: auto;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      .fa-gear:before {
+        content: "\f013";
+      }
+
+      .fa-download:before {
+        content: "\f019";
+      }
+    </style>
     <link href="https://www.alba-rosa.cz/assets/icon.ico" rel="icon" />
     <title>Alba-rosa.cz | QR Code Generator</title>
+    <meta
+      name="description"
+      content="Free QR code generator: type any text or link (up to 260 characters), generate the QR code and download it as a PNG image."
+    />
     <meta content="Alba-rosa.cz | QR Code Generator" property="og:title" />
     <meta
       content="Seamless access to information: Scan QR codes for instant data retrieval. Use our QR code services for instant scanning. Try it now!"
@@ -21,7 +49,7 @@
   </head>
 
   <body>
-    <div class="container">
+    <main class="container">
       <div class="qr-container">
         <div id="qrcode"></div>
         <form>
@@ -38,10 +66,9 @@
           <i class="fa fa-download"></i> DOWNLOAD
         </button>
       </div>
-    </div>
+    </main>
 
-    <script src="qrcode.js"></script>
-    <script src="app.js"></script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N5R1ZPMLWP"></script>
+    <script src="qrcode.js" defer></script>
+    <script src="app.js?v=2" defer></script>
   </body>
 </html>
